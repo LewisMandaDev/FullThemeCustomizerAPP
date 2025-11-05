@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  font-family: "Arial" sans-serif;
+}
+:root {
+  --dark-background: #252525;
+  --light-background: #fff;
+  --light-body-background: #f0f0f0;
+  --dark-body-background: #101010;
+}
+body {
+  transition: 0.15s;
+  background: var(--light-body-background);
+  color: #000;
+}
+body.dark {
+  background: var(--dark-body-background);
+  color: #fff;
+}
+
+.round-btn.active,
+.t-btn.active,
+.active {
+  border: 3px solid #eead94;
+}
+.header {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+button {
+  border: none;
+  transition: 0.2s;
+}
+button:hover {
+  box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+.wrapper {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.2);
+  background: var(--light-background);
+  height: 400px auto;
+}
+
+body.dark .container {
+  background: var(--dark-background);
+}
+
+.preset-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.preset-theme {
+  width: 100%;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 520;
+  border-radius: 10px;
+}
+
+.customize-btn {
+  width: 100%;
+  padding: 5px 10px;
+  border-radius: 50px;
+  background: #eead94;
+  font: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.mode-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.round-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  padding: 0;
+}
+.round-btn.light {
+  background: #fff;
+}
+.round-btn.dark {
+  background: #000;
+}
+
+.round-btn.system {
+  display: flex;
+  overflow: hidden;
+}
+.round-btn.system div.light {
+  background: #fff;
+  width: 60%;
+  height: 100%;
+}
+.round-btn div.dark {
+  background: #000;
+  width: 60%;
+  height: 100%;
+}
+
+.accent-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.typography-settings {
+  display: grid;
+}
+
+.t-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin: 2px;
+  margin-bottom: 10px;
+}
+
+.t-option {
+  margin-top: 10px;
+}

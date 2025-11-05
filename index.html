@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Full Theme Manager App</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="container">
+        <div class="themes">
+          <p class="header">Preset Themes</p>
+          <div class="preset-container">
+            <button class="preset-theme 0 active">
+              <p>adventure</p>
+            </button>
+            <button class="preset-theme 1">
+              <p>focus</p>
+            </button>
+            <button class="preset-theme 2">
+              <p>valentines</p>
+            </button>
+            <button class="preset-theme 3">
+              <p>green day</p>
+            </button>
+          </div>
+          <button class="customize-btn">custom theme</button>
+        </div>
+
+        <div class="color-settings">
+          <div class="theme-mode">
+            <p class="header">Theme settings</p>
+            <div class="mode-container">
+              <button
+                class="round-btn mode-btn light active"
+                id="light-mode-btn"
+              ></button>
+              <button
+                class="round-btn mode-btn dark"
+                id="dark-mode-btn"
+              ></button>
+              <button class="round-btn mode-btn system" id="system-mode-btn">
+                <div class="light"></div>
+                <div class="dark"></div>
+              </button>
+            </div>
+          </div>
+          <div class="theme-mode">
+            <p class="header">Accent colors</p>
+            <div class="accent-container">
+              <button class="round-btn active" id="m"></button>
+              <button class="round-btn" id="#"></button>
+              <button class="round-btn" id="m"></button>
+              <button class="round-btn" id="#"></button>
+              <button class="round-btn" id="m"></button>
+              <button class="round-btn" id="#"></button>
+              <button class="round-btn" id="m"></button>
+              <button class="round-btn" id="#"></button>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="header">Accent colors</p>
+          <div class="typography-settings">
+            <div>
+              <button class="t-btn active">B</button>
+              <button class="t-btn">i</button>
+            </div>
+            <div class="t-option">
+              <label for="font-family"> font</label>
+              <select name="font-family" id="font-family">
+                <option value="option-1">Times New Romans</option>
+                <option value="option-2">Calibri Body</option>
+                <option value="option-3">another font</option>
+              </select>
+            </div>
+            <div class="t-option">
+              <label for="font-size"> font</label>
+              <select name="font-size" id="font-size">
+                <option value="option-1">small</option>
+                <option value="option-2">Medium</option>
+                <option value="option-2">Large</option>
+                <option value="option-2">Extra Large</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script src="scripts.js"></script>
+</html>
